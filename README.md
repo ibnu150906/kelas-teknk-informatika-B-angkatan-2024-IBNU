@@ -1,0 +1,1 @@
+# kelas-teknk-informatika-B-angkatan-2024-IBNU
